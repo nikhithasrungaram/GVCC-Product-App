@@ -1,0 +1,82 @@
+:root {
+  --accent: #0077ff;
+  --muted: #666;
+}
+
+/* Global */
+body {
+  font-family: Inter, Arial, sans-serif;
+  margin: 0;
+  background: #f6f7fb;
+  color: #222;
+}
+
+/* Nav */
+.nav {
+  background: var(--accent);
+  color: white;
+  padding: 12px 20px;
+}
+.nav .nav-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1200px;
+  margin:auto;
+}
+.brand { font-weight:700; color:white; text-decoration:none; }
+.nav-links a { color: white; margin-left:16px; text-decoration:none; }
+
+/* Container */
+.container { max-width:1200px; margin:20px auto; padding:0 16px; }
+
+/* Grid */
+.grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:16px;
+}
+
+/* Card */
+.card {
+  background:white; border-radius:8px; padding:12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  display:flex; flex-direction:column; align-items:center;
+}
+.card img { width:100%; height:140px; object-fit:cover; border-radius:6px; }
+.card h3 { margin:10px 0 6px; font-size:1.05rem; }
+.card .short { color:var(--muted); font-size:0.95rem; margin-bottom:6px; }
+.card .price { font-weight:700; margin-bottom:8px; }
+.card-actions { display:flex; gap:8px; }
+
+.btn {
+  background: var(--accent); color:white; padding:8px 12px; border-radius:6px; text-decoration:none; border:none; cursor:pointer;
+}
+.btn.outline { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+
+/* Search row */
+.search-row { margin-bottom:16px; display:flex; justify-content:flex-end; }
+.search { padding:8px 12px; width:320px; border-radius:6px; border:1px solid #ddd; }
+
+/* Pagination */
+.pagination { display:flex; gap:12px; justify-content:center; align-items:center; margin-top:18px; }
+
+/* Details */
+.detail-row { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; }
+.detail-img { width:420px; max-width:100%; border-radius:8px; }
+.detail-info { max-width:640px; }
+
+/* Enquiry form */
+.enquiry-form { margin-top:12px; display:flex; flex-direction:column; gap:8px; max-width:480px; }
+.enquiry-form input, .enquiry-form textarea { padding:10px; border-radius:6px; border:1px solid #ddd; width:100%; }
+.form-msg { color:green; margin-top:8px; }
+
+/* Admin table */
+.enquiry-table { width:100%; border-collapse:collapse; margin-top:12px; }
+.enquiry-table th, .enquiry-table td { padding:8px; border:1px solid #eee; text-align:left; }
+.enquiry-table th { background:var(--accent); color:white; }
+
+/* Responsive */
+@media (max-width:720px) {
+  .nav .nav-inner { flex-direction:column; gap:8px; align-items:flex-start; }
+  .search { width:100%; }
+}
